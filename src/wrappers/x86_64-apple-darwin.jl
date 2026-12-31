@@ -11,7 +11,7 @@ function __init__()
     JLLWrappers.@generate_init_header(CompilerSupportLibraries_jll, StreamVByte_jll, CPUInfo_jll, mimalloc_jll)
     JLLWrappers.@init_library_product(
         libkiwi,
-        "lib/libkiwi.0.25.0.dylib",
+        "lib/libkiwi.0.26.0.dylib",
         RTLD_LAZY | RTLD_DEEPBIND,
     )
 

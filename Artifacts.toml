@@ -1,156 +1,156 @@
 [[Kiwi]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "be5de0f9813ef8f6fdecb90b4da21ab6c9aeacc6"
+git-tree-sha1 = "3ab91422b893e161943698dcc7b065101a16ae84"
 libc = "glibc"
 os = "linux"
 
     [[Kiwi.download]]
-    sha256 = "929015f8c35a7dbd283ccd75504b29a9efbe0b1c1c6bf0bcd141c7e3600ec037"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "f986ad2fb7258e88db4d2fbdab1c4e02eb97222a1a06b1ad2a2820bcea563dd2"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.i686-linux-gnu-cxx11.tar.gz"
 [[Kiwi]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "ea573b64700e5a56af13709bdedbb65436c3173b"
+git-tree-sha1 = "55ad7c60a46cee6b5a51047ad51f03b55d71ea65"
 libc = "glibc"
 os = "linux"
 
     [[Kiwi.download]]
-    sha256 = "8be5d2f05972329e8233b8372420aaa6c042e3313cc54689fa6763430d6e9c1a"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "3d23a26ad0bca4403ebe7fc8c5abf1b8f97649adb50f7108200cd88d2d15c05c"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.x86_64-linux-gnu-cxx11.tar.gz"
 [[Kiwi]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "be810d42fcf4e536cafdb41a74af446d65d97c1c"
+git-tree-sha1 = "6446111718761b2ed20b4bdd825ce7b82b654edb"
 libc = "glibc"
 os = "linux"
 
     [[Kiwi.download]]
-    sha256 = "6856a114517709249aad0c8acc40f8368986a7cf33e1fbbc5687498b968f6491"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "eafeccc232e43d476a32d28e26ec9cd6550176686b9abb2964406675759e1cfa"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.aarch64-linux-gnu-cxx11.tar.gz"
 [[Kiwi]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "f895d5e872fae07ee58636e89aa423130f93cf68"
+git-tree-sha1 = "1ced31f7e441fe1e4b3d079019074b6443e67cf2"
 libc = "glibc"
 os = "linux"
 
     [[Kiwi.download]]
-    sha256 = "f0de7690c9deb28ce034f7c55ccbbc6061c9da3017e3586eea4120acb0e71d3e"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "53c4dbedf650b2ab4dbbe2ad77ce779fd710dc8467faed845f16d86cf6073498"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[Kiwi]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "6f51fa7592bdfd177cc32d285ae46cf4467e4b35"
+git-tree-sha1 = "cdfeca4c2a8c0543dc82cae26e222ab576b26250"
 libc = "glibc"
 os = "linux"
 
     [[Kiwi.download]]
-    sha256 = "6a120ddf66ebab1ffc3550696b95dbf6765f91946e0a392e44fcbcd852c5cb02"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "1c593c73658c42730093ee5d04bb1a5b7037418da5035b3a48d05f501fa2150f"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[Kiwi]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8822b09be10b48c4b31d8ec31d6fb44d9ea4955f"
+git-tree-sha1 = "3510246fd984309bf048091348dd448eca736e26"
 libc = "glibc"
 os = "linux"
 
     [[Kiwi.download]]
-    sha256 = "d0531286b47721d6d79fe378fefda38942a5d0a71c7a2d7a01aea817ed7f541a"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "77dc150ac81203cef182dbfc74e55690d19500bd2d2e7fe0d828563700d635ef"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.riscv64-linux-gnu-cxx11.tar.gz"
 [[Kiwi]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "65e873f200d35763a6420c1e0bcd75a4df1b9215"
+git-tree-sha1 = "7996931f6f66e09d38d330aa7b7547495d9f6ebc"
 libc = "musl"
 os = "linux"
 
     [[Kiwi.download]]
-    sha256 = "cb846c25332601ec2a177cbfb70562a5f85351a3498381ef8c805a276ff781bd"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "fc6b9416da452b60f30df07963dc906109e981cbbf2edf90350e44f2f64afbf0"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.i686-linux-musl-cxx11.tar.gz"
 [[Kiwi]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a19636bcb2855835e78fa71c7d32844ea5f7b9fe"
+git-tree-sha1 = "35ae6e957e4a181374755ef4eb229a25b0d6e00f"
 libc = "musl"
 os = "linux"
 
     [[Kiwi.download]]
-    sha256 = "920c17e18126a2a756b579a0da2e467d95209f7f70f9a636cf5a588ea46fd6a1"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "27caf4ec504dd2bfb4f630242ddafb57ef0e5cad5689aea9a7c2daa39b6aaaf6"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.x86_64-linux-musl-cxx11.tar.gz"
 [[Kiwi]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4da0767e488a1d181eb1a6410e26be3f52069921"
+git-tree-sha1 = "7fce0185cdf6dce3f62c5903eaa8a5f0dd27c922"
 libc = "musl"
 os = "linux"
 
     [[Kiwi.download]]
-    sha256 = "2202ded513e1c84e41dc756dbd055379756541e222443155e54984de9c7cd9c7"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "dd0658c75774eafc89150face5f59dab61d213533390231de469f25544ed713b"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.aarch64-linux-musl-cxx11.tar.gz"
 [[Kiwi]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "67acc964628d8fe3f8ed350d6c8c6e5ab58534a7"
+git-tree-sha1 = "547b0c8b46d57cfcc1362b6fd4d1aaf9aafd8a79"
 libc = "musl"
 os = "linux"
 
     [[Kiwi.download]]
-    sha256 = "bd58b045c6add35e980ca7ad82019e4ea5578fb953f57ac43ceffdb30ea6dace"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "14292553ccd13d12239e949e2b899da1d424f56db4d9bd2ad10f3643c6cbf33f"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[Kiwi]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5af9df9ffe49c1656b85bf12c6f91d8c0951b2db"
+git-tree-sha1 = "cb3b66e840aea8ad472992d4a93f1210b6ad37da"
 libc = "musl"
 os = "linux"
 
     [[Kiwi.download]]
-    sha256 = "01f0db0747441049611ac92f368f32133e2f56838d397dfa917cbcc112dfdc26"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "46d6e624d55798b4dfe61b33995e431e3c83b1ea5b01129f4ec9f42aea210a1f"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[Kiwi]]
 arch = "x86_64"
-git-tree-sha1 = "bb5307d112c293fc48ac7da4dc822d9a5bf50f7d"
+git-tree-sha1 = "15af400e7aaaac390ce8d9bc48acd177e7049dfe"
 os = "macos"
 
     [[Kiwi.download]]
-    sha256 = "f01c196787cf0e00febd6e289cc8239637e464c7bb163b2e5b29e10f1f40aaf6"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "e0767ff551cf9b34daffbee8766b717cf539e174b7e3ee44b6a3a12591874405"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.x86_64-apple-darwin.tar.gz"
 [[Kiwi]]
 arch = "aarch64"
-git-tree-sha1 = "27f6a922e7d5f74b6e61bf194b8a11554655b102"
+git-tree-sha1 = "31580858d6f66a9198cde7520d250ae4cd06f196"
 os = "macos"
 
     [[Kiwi.download]]
-    sha256 = "02891e103709e2e5d0d9241d69bf22e377e384a2319bc56367c541bd0594b046"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "9cf749ea3aad72a72a1acbb6c92971c5a3951e2fecaad970ec1a9a8404da7db4"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.aarch64-apple-darwin.tar.gz"
 [[Kiwi]]
 arch = "x86_64"
-git-tree-sha1 = "251349d197e326fad2cca2c7044a9849ce196320"
+git-tree-sha1 = "2b7c92502f2209df07d383f715b7a535ea511fcd"
 os = "freebsd"
 
     [[Kiwi.download]]
-    sha256 = "e6e870a5c0a73afad52cc5a687671294bbbeae714da1dfed37a57743b766d9c5"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "d293d294cc34978b94593eced31b79cd3b677f41dcb74d4b4847e4af52f6731f"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.x86_64-unknown-freebsd.tar.gz"
 [[Kiwi]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "93678f804499941a6bdfc52a2d173d66ecbe44d2"
+git-tree-sha1 = "2228e467faa7e42f479bb69d9db4d21ddc1e8cb8"
 os = "windows"
 
     [[Kiwi.download]]
-    sha256 = "e83ded1afc6d66728c6d1b2654f08ac1dc564f4f2c1460ba0a18347500cd353e"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "9576e8dedd5574e1e99f87649e1ebe7216a81e73fd944df488dc3f9f2805c912"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.i686-w64-mingw32-cxx11.tar.gz"
 [[Kiwi]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4aeea1f29d186aaa281713d1dede75baaddd9472"
+git-tree-sha1 = "cd21e5fa1148af17d35a217a07e2fa603d961a8c"
 os = "windows"
 
     [[Kiwi.download]]
-    sha256 = "67e1ca12283df7935c6a3e49a0c370eab53c58ca29e36422830f922ac4996082"
-    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.25.0+0/Kiwi.v0.25.0.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "2fb4052a1e44af4736b3779241f469fdad3e083a03fa763484cea987355e85a7"
+    url = "https://github.com/JuliaBinaryWrappers/Kiwi_jll.jl/releases/download/Kiwi-v0.26.0+0/Kiwi.v0.26.0.x86_64-w64-mingw32-cxx11.tar.gz"
